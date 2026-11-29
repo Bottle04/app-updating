@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.4.apk",
-  "releaseNotes": "• Chặn nhận nhầm màn hình hoàn tất / hủy chuyến nhưng vẫn bắt chuẩn đơn nối chuyến\n• Sửa lỗi bấm/ghi lịch sử trùng lặp 2-3 lần trong cùng 1 giây\n• Tối ưu tốc độ quét & nhận đơn lên mức tức thì (giảm độ trễ)",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.5.apk",
+  "releaseNotes": "• Tự động tạm nghỉ, không quét/bấm đơn và không ghi lịch sử khi inDrive đang ở chế độ Ngoại tuyến (Offline)\n• Giữ nguyên các tối ưu tốc độ nhận đơn & chống trùng lặp từ v1.0.4",
   "forceUpdate": false
 }
