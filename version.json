@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.3.apk",
-  "releaseNotes": "• Bổ sung mục Khoảng cách đón chấp nhận tối đa vào bộ lọc từ khóa\n• Tối ưu so khớp từ khóa: khách chọn không dấu vẫn khớp 100% với từ khóa có dấu\n• Cập nhật OTA tự động",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.4.apk",
+  "releaseNotes": "• Chặn nhận nhầm màn hình hoàn tất / hủy chuyến nhưng vẫn bắt chuẩn đơn nối chuyến\n• Sửa lỗi bấm/ghi lịch sử trùng lặp 2-3 lần trong cùng 1 giây\n• Tối ưu tốc độ quét & nhận đơn lên mức tức thì (giảm độ trễ)",
   "forceUpdate": false
 }
