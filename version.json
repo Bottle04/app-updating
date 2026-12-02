@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.8.apk",
-  "releaseNotes": "• Thêm công tắc Bật/Tắt Âm Thanh Báo Trúng Chuyến ngay trên Trang chính (có nút Nghe thử)\n• Phát âm thanh ting-ting ngắn (~2 giây) qua kênh Âm lượng Phương tiện / Media (không theo Nhạc chuông)\n• Chờ xác minh 1-2 giây inDrive đã vào màn hình nhận chuyến thành công rồi mới phát âm thanh",
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.9.apk",
+  "releaseNotes": "• Tăng thời lượng âm thanh báo nhận chuyến lên ~4 giây (2 nhịp ting-ting rõ ràng)\n• Giữ nguyên kênh Âm lượng Phương tiện (Media) và xác minh nhận chuyến trước khi kêu",
   "forceUpdate": false
 }
