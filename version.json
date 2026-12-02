@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.5.apk",
-  "releaseNotes": "• Tự động tạm nghỉ, không quét/bấm đơn và không ghi lịch sử khi inDrive đang ở chế độ Ngoại tuyến (Offline)\n• Giữ nguyên các tối ưu tốc độ nhận đơn & chống trùng lặp từ v1.0.4",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.6.apk",
+  "releaseNotes": "• Thêm Chế độ bộ lọc riêng: Lọc Theo Đơn Giá / 1 Km (lọc khoảng cách đón + số tiền tối thiểu/km, có chế độ chạy thử nghiệm)\n• Tích hợp OCR offline cắt đúng bong bóng POINT_B_TOOLTIP trên bản đồ\n• Nâng cấp Fast-path nhận diện đúng toàn bộ ID mới của inDriver 5.195.0 (tăng tốc nhận đơn tối đa)",
   "forceUpdate": false
 }
