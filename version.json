@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.6.apk",
-  "releaseNotes": "• Thêm Chế độ bộ lọc riêng: Lọc Theo Đơn Giá / 1 Km (lọc khoảng cách đón + số tiền tối thiểu/km, có chế độ chạy thử nghiệm)\n• Tích hợp OCR offline cắt đúng bong bóng POINT_B_TOOLTIP trên bản đồ\n• Nâng cấp Fast-path nhận diện đúng toàn bộ ID mới của inDriver 5.195.0 (tăng tốc nhận đơn tối đa)",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.7.apk",
+  "releaseNotes": "• Tự động click mở ngay thẻ đơn ở Danh sách nếu đủ tiêu chí điểm đón (không cần chờ popup tự nổi lên) để đo số km cuốc xe\n• Tự động quay lại Danh sách nếu đơn mở ra không đạt mức tiền/1km\n• Rút ngắn vùng cắt OCR bản đồ giúp đo km nhanh hơn & lọc sạch tên khách/giờ đăng trên danh sách",
   "forceUpdate": false
 }
