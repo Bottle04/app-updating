@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.9.apk",
-  "releaseNotes": "• Tăng thời lượng âm thanh báo nhận chuyến lên ~4 giây (2 nhịp ting-ting rõ ràng)\n• Giữ nguyên kênh Âm lượng Phương tiện (Media) và xác minh nhận chuyến trước khi kêu",
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.0.apk",
+  "releaseNotes": "• Chỉ phát âm thanh ting-ting (~4s, kênh Media) khi thực sự vào màn hình \"Tôi ở đây\" (khách đã chốt chuyến), không kêu trong lúc chờ xác nhận\n• Hỗ trợ chặn chính xác chế độ \"Ngoại tuyến\" trên inDriver 5.195+ (kể cả khi popup/đơn cũ đè lên), giữ nguyên nút Tự động nhận để tự chạy lại ngay khi gạt Trực tuyến",
   "forceUpdate": false
 }
