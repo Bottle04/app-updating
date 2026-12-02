@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.7.apk",
-  "releaseNotes": "• Tự động click mở ngay thẻ đơn ở Danh sách nếu đủ tiêu chí điểm đón (không cần chờ popup tự nổi lên) để đo số km cuốc xe\n• Tự động quay lại Danh sách nếu đơn mở ra không đạt mức tiền/1km\n• Rút ngắn vùng cắt OCR bản đồ giúp đo km nhanh hơn & lọc sạch tên khách/giờ đăng trên danh sách",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.0.8.apk",
+  "releaseNotes": "• Thêm công tắc Bật/Tắt Âm Thanh Báo Trúng Chuyến ngay trên Trang chính (có nút Nghe thử)\n• Phát âm thanh ting-ting ngắn (~2 giây) qua kênh Âm lượng Phương tiện / Media (không theo Nhạc chuông)\n• Chờ xác minh 1-2 giây inDrive đã vào màn hình nhận chuyến thành công rồi mới phát âm thanh",
   "forceUpdate": false
 }
