@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.2",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.2.apk",
-  "releaseNotes": "• Hỗ trợ bắt chính xác popup đơn nối chuyến nổ đè khi đang chạy cuốc xe gần điểm trả khách (quét đa cửa sổ overlay, không để nền chuyến cũ chặn nhầm & tự trích xuất đủ giá/điểm đón nếu thiếu ViewId)\n• Sửa lỗi cờ Ngoại tuyến đọc nhầm từ cửa sổ nền khi đang chạy chuyến thực tế",
+  "versionCode": 14,
+  "versionName": "1.1.3",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.3.apk",
+  "releaseNotes": "• Sửa triệt để lỗi bộ lọc Tiêu chí giá cước & Đơn giá/km bỏ qua check giá tiền khi để chế độ Kết hợp ANY (bên trong mỗi bộ lọc luôn kiểm tra ĐỒNG THỜI giá/đơn giá + khoảng cách đón)\n• Tăng tốc OCR cho Lọc Đơn giá/1km: khởi tạo sẵn ML Kit, tách gọn cụm bong bóng km thay vì cả bản đồ, nới timeout lên 1.5s và retry tức thì không chờ rỗi 800ms\n• Làm rõ giải thích Cách kết hợp nhiều bộ lọc trong trang Cài đặt lọc",
   "forceUpdate": false
 }
