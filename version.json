@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.1.apk",
-  "releaseNotes": "• Vá lỗi đua luồng chụp bản đồ (mã lỗi 3) và không còn khóa oan đơn 30 giây khi chưa đọc kịp km\n• Rút ngắn khóa đơn vừa bấm xuống 7 giây để nhận lại ngay nếu khách chưa chốt & đơn nổi lại sau 20 giây\n• Chờ khung đơn trượt xong hiệu ứng mới đo/bấm, đẩy ghi log debug ra luồng phụ và giữ hỗ trợ popup đơn nối chuyến khi đang chạy cuốc xe",
+  "versionCode": 15,
+  "versionName": "1.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.2.apk",
+  "releaseNotes": "• Thiết lập cơ chế tự động xóa lịch sử đơn hàng đã quét cũ hơn 24 giờ trên máy\n• Giữ nguyên độ ổn định bộ lọc từ bản 1.1.1 và hỗ trợ bắt popup đơn nối chuyến khi đang chạy cuốc xe",
   "forceUpdate": false
 }
