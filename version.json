@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.2",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.2.apk",
-  "releaseNotes": "• Thiết lập cơ chế tự động xóa lịch sử đơn hàng đã quét cũ hơn 24 giờ trên máy\n• Giữ nguyên độ ổn định bộ lọc từ bản 1.1.1 và hỗ trợ bắt popup đơn nối chuyến khi đang chạy cuốc xe",
+  "versionCode": 16,
+  "versionName": "1.1.3",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.3.apk",
+  "releaseNotes": "• Sửa bộ lọc 'Chỉ Nhận Cuốc Theo Từ Khóa' sang chỉ kiểm tra Điểm đến (không còn tự nhận nhầm nếu từ khóa chỉ xuất hiện ở Điểm đón)\n• Giữ nguyên cơ chế tự xóa lịch sử sau 24 giờ, hỗ trợ popup nối chuyến và độ ổn định của bản 1.1.2",
   "forceUpdate": false
 }
