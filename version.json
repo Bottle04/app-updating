@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.3",
-  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v1.1.3.apk",
-  "releaseNotes": "• Sửa bộ lọc 'Chỉ Nhận Cuốc Theo Từ Khóa' sang chỉ kiểm tra Điểm đến (không còn tự nhận nhầm nếu từ khóa chỉ xuất hiện ở Điểm đón)\n• Giữ nguyên cơ chế tự xóa lịch sử sau 24 giờ, hỗ trợ popup nối chuyến và độ ổn định của bản 1.1.2",
+  "versionCode": 17,
+  "versionName": "2.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/Bottle04/app-updating/main/app-v2.0.0.apk",
+  "releaseNotes": "• Thêm bộ lọc Loại trừ điểm đến: tự động bỏ qua các đơn có điểm đến thuộc khu vực bạn không muốn chạy\n• Thêm tùy chọn Bỏ qua đơn giao hàng (bật mặc định): không nhận nhầm đơn giao hàng\n• Nâng cấp giao diện mới trực quan hơn, bổ sung thẻ Tóm tắt quy tắc đang áp dụng để kiểm tra nhanh\n• Nâng độ chính xác nhận diện ô km bản đồ (OCR) và so khớp điểm đến có/không dấu",
   "forceUpdate": false
 }
